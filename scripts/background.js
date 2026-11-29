@@ -4,11 +4,29 @@ const ctx = canvas.getContext("2d");
 const TILE_SOURCES = [
     "./assets/background/tile1.png",
     "./assets/background/tile2.png",
+    "./assets/background/tile3.png",
+    "./assets/background/tile4.png",
+    "./assets/background/tile5.png",
+    "./assets/background/tile6.png",
+    "./assets/background/tile7.png",
+    "./assets/background/tile8.png",
+    "./assets/background/tile9.png",
+    "./assets/background/tile10.png",
+    "./assets/background/tile11.png",
+    "./assets/background/tile12.png",
+    "./assets/background/tile13.png",
+    "./assets/background/tile14.png",
+    "./assets/background/tile15.png",
+    "./assets/background/tile16.png",
+    "./assets/background/tile17.png",
+    "./assets/background/tile18.png",
+    "./assets/background/tile19.png",
+    "./assets/background/tile20.png",
 ];
 
 const TILE_SIZE = 128;
-const DX = -0.5;
-const DY = 0.5;
+const DX = -1;
+const DY = 1;
 
 let rows = 0;
 let cols = 0;
@@ -42,7 +60,17 @@ function drawTile(tile_index, col, row) {
     ctx.drawImage(tiles[tile_index], x, y, TILE_SIZE, TILE_SIZE);
 }
 
+let drawCount = 0; //keeps track of how often to update
+
 function updateAndDraw() {
+    requestAnimationFrame(updateAndDraw);
+
+    drawCount++;
+    if (drawCount % 2 !== 0) {
+        return;
+    }
+
+
     ctx.clearRect(0, 0, canvas.width, canvas.height);
 
     offset_x += DX;
@@ -68,7 +96,7 @@ function updateAndDraw() {
         }
     }
 
-    requestAnimationFrame(updateAndDraw);
+
 }
 
 function loadImage(src) {
