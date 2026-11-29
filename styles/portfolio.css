@@ -36,6 +36,14 @@
     display: block;
 }
 
+details {
+    margin: 0.3rem;
+}
+
+details li {
+    margin: 0;
+}
+
 code {
     display: inline-block;
     margin-top: 0.5rem;
