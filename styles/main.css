@@ -2,6 +2,7 @@
 
 :root {
     --border-color: rgb(53, 53, 53);
+    --link-color: #004F99;
 }
 
 html,
@@ -31,6 +32,7 @@ body>* {
 
 .dark-mode {
     --border-color: aliceblue;
+    --link-color: #73BCFF;
     background-color: rgb(56, 55, 55);
     color: aliceblue;
 }
@@ -43,6 +45,10 @@ body>* {
 
 
 /* Universal: */
+
+a {
+    color: var(--link-color);
+}
 
 .rounded-border {
     border-radius: 6px;
