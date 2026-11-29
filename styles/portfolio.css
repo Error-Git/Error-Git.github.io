@@ -52,6 +52,16 @@ code {
 
     .overlapping-images {
         width: 100%;
+        height: auto;
+    }
+
+    .overlapping-images img:nth-child(1) {
+        width: 100%;
+        position: relative;
+    }
+
+    .overlapping-images img:nth-child(2) {
+        display: none;
     }
 
     .project-description {
