@@ -1,0 +1,70 @@
+{
+    "professions": [
+        {
+            "title": "Git",
+            "cursiveTitle": "(GitHub)",
+            "en": "Essential basic knowledge and prefers branches and conventional commits",
+            "sv": "Väsentlig grundkunskap och föredrar branches samt conventional commits"
+        },
+        {
+            "title": "Node",
+            "cursiveTitle": "",
+            "en": "Practical experience through Playwright, Next.js and npm",
+            "sv": "Praktisk erfarenhet från Playwright, Next.js och npm"
+        },
+        {
+            "title": "Playwright",
+            "cursiveTitle": "",
+            "en": "Written a collection of web tests",
+            "sv": "Skrivit en samling webbtester"
+        },
+        {
+            "title": "Next.js",
+            "cursiveTitle": "",
+            "en": "Used as the main framework for a couple of web projects",
+            "sv": "Använt som huvud framework för ett par webb project"
+        },
+        {
+            "title": "React",
+            "cursiveTitle": "",
+            "en": "Experience from Next.js",
+            "sv": "Erfarenhet från Next.js"
+        },
+        {
+            "title": "Tailwind",
+            "cursiveTitle": "",
+            "en": "Basic knowledge from standalone usage, mainly from Next.js projects",
+            "sv": "Grundläggande kunskap från enskilt användande, huvudsakligen från Next.js projekt"
+        },
+        {
+            "title": "Windows",
+            "cursiveTitle": "(10 / 11)",
+            "en": "Main OS",
+            "sv": "Huvudsakligt OS"
+        },
+        {
+            "title": "Linux",
+            "cursiveTitle": "(Ubuntu / Mint)",
+            "en": "Experience through school and my server computer",
+            "sv": "Erfarenhet från skolan och min serverdator"
+        },
+        {
+            "title": "Autodesk - Fusion",
+            "cursiveTitle": "",
+            "en": "Basic knowledge, moved on to Inventor",
+            "sv": "Grundläggande kunskap, bytte till Inventor"
+        },
+        {
+            "title": "Autodesk - Inventor",
+            "cursiveTitle": "",
+            "en": "Most of my CAD projects are made in Inventor",
+            "sv": "Majoriteten av mina CAD project är gjorda i Inventor"
+        },
+        {
+            "title": "Scrum",
+            "cursiveTitle": "",
+            "en": "Practical experience through my upper secondary school engineer education",
+            "sv": "Praktisk erfarenhet från min gymnasieingenjörs utbildning"
+        }
+    ]
+}

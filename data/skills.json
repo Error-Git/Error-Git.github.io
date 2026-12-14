@@ -1,0 +1,46 @@
+{
+    "skills": [
+        {
+            "title": "JavaScript",
+            "cursiveTitle": "",
+            "en": "Most experience in this, used it actively since around 2022",
+            "sv": "Mest erfarenhet med denna, använt aktivt sedan ungefär 2022"
+        },
+        {
+            "title": "HTML",
+            "cursiveTitle": "",
+            "en": "Used actively since around 2022 together with JS",
+            "sv": "Använt aktivt sedan ungefär 2022 tillsammans med JS"
+        },
+        {
+            "title": "CSS",
+            "cursiveTitle": "",
+            "en": "Used since around 2022 together with HTML",
+            "sv": "Använt sedan ungefär 2022 tillsammans med HTML"
+        },
+        {
+            "title": "TypeScript",
+            "cursiveTitle": "(tsx)",
+            "en": "Primarly used when creating Playwright tests and while using the Next.js framework",
+            "sv": "Primärt använts vid skapandet av Playwright tester och med Next.js framework"
+        },
+        {
+            "title": "Python",
+            "cursiveTitle": "",
+            "en": "My first real programming language, always comfortable when using",
+            "sv": "Mitt första riktiga programmeringsspråk, alltid bekväm att använda"
+        },
+        {
+            "title": "Java",
+            "cursiveTitle": "",
+            "en": "Basic knowledge",
+            "sv": "Grundläggande kunskaper"
+        },
+        {
+            "title": "GDShader",
+            "cursiveTitle": "",
+            "en": "Created a collection of different shaders for a Godot game",
+            "sv": "Gjort en samling olika shaders till ett Godot spel"
+        }
+    ]
+}

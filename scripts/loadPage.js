@@ -7,8 +7,12 @@ async function loadPage(url) {
     const response = await fetch(url);
 
     main.innerHTML = await response.text();
-    generateSkillsList();
-    generateProfessionsList();
+
+    console.log(url);
+    if (url === "pages/cv.html") {
+        await generateSkillsList();
+        await generateProfessionsList();
+    }
 
     if (localStorage.getItem("lang") === "sv") {
         toggleLang();
@@ -20,4 +24,3 @@ async function loadPage(url) {
 
 const saved_page = localStorage.getItem("page") || "pages/cv.html";
 loadPage(saved_page);
-
